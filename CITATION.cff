@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Conformal Effort Intervals: Distribution-Free Prediction Intervals for Software Effort and Their Empirical Reliability under Deployment Shift"
+message: "If you use this software or its results, please cite the accompanying manuscript."
+type: software
+authors:
+  - family-names: Draz
+    given-names: Amany M.
+    affiliation: "Faculty of Computers and Information, Kafrelsheikh University, Egypt"
+    email: amany.deraz@fci.kfs.edu.eg
+  - family-names: Abdel-Fattah
+    given-names: Manal A.
+    affiliation: "Faculty of Computers and Artificial Intelligence, Helwan University, Egypt"
+  - family-names: Azzam
+    given-names: Safaa M.
+    affiliation: "Faculty of Computers and Artificial Intelligence, Helwan University, Egypt"
+version: "1.0.0"
+date-released: "2026-09-30"
+repository-code: "https://github.com/AmanyDraz/Guaranteed-effort-intervals-repo"
+doi: "10.5281/zenodo.22729123"
+license: MIT
+keywords:
+  - software effort estimation
+  - conformal prediction
+  - prediction intervals
+  - uncertainty quantification
+  - distribution-free inference
+  - data leakage
+  - cross-company estimation

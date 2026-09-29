@@ -1,0 +1,30 @@
+Upstream dataset source
+=======================
+
+repository : https://github.com/Derek-Jones/software-estimation-datasets
+commit     : e3fbd4faa2a5aec94b06535369664c3ebbcbac39
+dated      : 2025-05-07
+accessed   : August 2026
+
+Files taken from this commit
+----------------------------
+china.arff, Desharnais.csv, COCOMO-81.csv, maxwell.arff, albrecht.arff
+    redistributed in data/raw/
+
+SiP/Sip-task-info.csv, SiP/est-act-dates.csv
+Huijgens492.zip
+CESAW.tgz
+    cloned at runtime by notebooks 02, 03 and 05; not redistributed
+
+To reproduce the exact inputs
+-----------------------------
+    git clone https://github.com/Derek-Jones/software-estimation-datasets.git ds
+    cd ds && git checkout e3fbd4faa2a5aec94b06535369664c3ebbcbac39
+
+Notebooks 01, 02, 03 and 05 clone the repository and check out this commit in their
+setup cell, and print the resolved hash so the pin is visible in the output. If that
+line reports a different hash, the results should not be compared with the published
+figures.
+
+SEERA is not from this source. It is available from Zenodo at
+doi:10.5281/zenodo.4066438, version 1.1, and is supplied by the user to notebook 04.

@@ -1,0 +1,5 @@
+dataset,n,features,min_effort,max_effort,unit
+China,499,12,26.0,54620.0,person-hours
+Desharnais,81,10,546.0,23940.0,person-hours
+COCOMO81,63,19,5.9,11400.0,person-months
+Maxwell,62,26,583.0,63694.0,person-months
