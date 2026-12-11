@@ -9,14 +9,14 @@ authors:
     email: amany.deraz@fci.kfs.edu.eg
   - family-names: Abdel-Fattah
     given-names: Manal A.
-    affiliation: "Faculty of Computers and Artificial Intelligence, Helwan University, Egypt"
+    affiliation: "Faculty of Computers and Artificial Intelligence, Capital University, Egypt"
   - family-names: Azzam
     given-names: Safaa M.
-    affiliation: "Faculty of Computers and Artificial Intelligence, Helwan University, Egypt"
+    affiliation: "Faculty of Computers and Artificial Intelligence, Capital University, Egypt"
 version: "1.0.0"
 date-released: "2026-09-30"
 repository-code: "https://github.com/AmanyDraz/Guaranteed-effort-intervals-repo"
-doi: "10.5281/zenodo.22729123"
+doi: "10.5281/zenodo.23047800" 
 license: MIT
 keywords:
   - software effort estimation
